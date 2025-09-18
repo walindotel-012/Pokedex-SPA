@@ -1,0 +1,8 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Tipografía moderna y legible */
+body {
+  @apply font-sans text-textGray bg-gray-50;
+}
